@@ -1,0 +1,14 @@
+# Dependency directories
+node_modules/
+
+# Local environment configuration files (containing credentials)
+.env
+env
+
+# IDE / Editor folders
+.vscode/
+.idea/
+
+# OS metadata
+.DS_Store
+Thumbs.db
